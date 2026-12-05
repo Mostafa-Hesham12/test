@@ -440,6 +440,7 @@
         },
         "collection_pcXVWc": {
           "type": "collection",
+          "disabled": true,
           "settings": {
             "collection": "blck-friday-perfect-duo",
             "title": "",
@@ -468,6 +469,7 @@
         },
         "collection_6j9mNR": {
           "type": "collection",
+          "disabled": true,
           "settings": {
             "collection": "korean-beautys-steals",
             "title": "Black Friday Steals",
@@ -506,8 +508,8 @@
         "color_scheme": "",
         "section_header_alignment": "left",
         "section_header_alignment_mobile": "inherit",
-        "subheading": "",
-        "heading": "Korean Beautys Black Friday",
+        "subheading": "BUY ONE GET 50% ON SECOND",
+        "heading": "KB CLEARANCE!",
         "highlight_style": "none",
         "highlight_font_style": "italic",
         "highlight_style_color": "",
