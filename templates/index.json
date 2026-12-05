@@ -162,7 +162,6 @@
       "blocks": {
         "slide_fHWT3r": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "color_scheme": "scheme-1",
             "background": "shopify://shop_images/Untitled_design_87.jpg",
@@ -240,6 +239,7 @@
         },
         "slide_JhU8hg": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "color_scheme": "scheme-inverse",
             "background": "shopify://shop_images/koreanbeautys_Black_Friday_1.jpg",
@@ -558,15 +558,15 @@
         "text_QWap4d": {
           "type": "text",
           "settings": {
-            "text": "<p>Save On 10% On All Products!</p>",
+            "text": "<p>Save On 5% On All Products!</p>",
             "text_color": "base-text"
           }
         },
         "code_FWe4HN": {
           "type": "code",
           "settings": {
-            "discount_code": "KBFRIDAY10",
-            "button_label": "Use Code:  KBFRIDAY10",
+            "discount_code": "KBS5",
+            "button_label": "Use Code:   KBS5",
             "button_style": "btn--primary",
             "button_icon": "none"
           }
@@ -594,7 +594,7 @@
         "heading_pjmkMq": {
           "type": "heading",
           "settings": {
-            "heading": "&nbsp;KBFRIDAY10&nbsp;",
+            "heading": "KBS5",
             "highlight_style": "none",
             "highlight_font_style": "italic",
             "highlight_style_color": "",
@@ -605,7 +605,7 @@
         "text_jzHyD3": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>10% OFF ON ALL ITEMS USING KBFRIDAY10 CODE!</strong></p>",
+            "text": "<p><strong>5% OFF ON ALL ITEMS USING KBS5 CODE!</strong></p>",
             "text_size": "text-base",
             "text_line_limit": "none",
             "button_style": "btn--underline",
