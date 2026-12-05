@@ -1013,6 +1013,7 @@
       "block_order": [
         "collection_awmYYV"
       ],
+      "disabled": true,
       "name": "t:sections.featured-collection.presets__1.name",
       "settings": {
         "container": "fixed",
