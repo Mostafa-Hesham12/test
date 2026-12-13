@@ -596,7 +596,7 @@
         "heading_pjmkMq": {
           "type": "heading",
           "settings": {
-            "heading": "KBS5",
+            "heading": "HAPPY NEW YEAR!",
             "highlight_style": "none",
             "highlight_font_style": "italic",
             "highlight_style_color": "",
@@ -607,7 +607,7 @@
         "text_jzHyD3": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>5% OFF ON ALL ITEMS USING KBS5 CODE!</strong></p>",
+            "text": "<p><strong>10% OFF ON ALL ITEMS USING NEWYEAR10 CODE!</strong></p>",
             "text_size": "text-base",
             "text_line_limit": "none",
             "button_style": "btn--underline",
