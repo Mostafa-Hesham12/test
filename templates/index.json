@@ -560,15 +560,15 @@
         "text_QWap4d": {
           "type": "text",
           "settings": {
-            "text": "<p>Save On 5% On All Products!</p>",
+            "text": "<p>Save On 10% On All Products!</p>",
             "text_color": "base-text"
           }
         },
         "code_FWe4HN": {
           "type": "code",
           "settings": {
-            "discount_code": "KBS5",
-            "button_label": "Use Code:   KBS5",
+            "discount_code": "NEWYEAR10",
+            "button_label": "Use Code:   NEWYEAR10",
             "button_style": "btn--primary",
             "button_icon": "none"
           }
